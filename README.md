@@ -13,22 +13,23 @@ To analyze sales data using cloud services and visualize insights.
 - CSV Dataset
 
 ## 📂 Dataset
-OrderID,Product,Category,Price,Quantity
-1,Laptop,Electronics,50000,1
-2,Mobile,Electronics,20000,2
-3,Shoes,Fashion,3000,3
-4,Watch,Fashion,5000,1
-5,Headphones,Electronics,2000,4
-6,Tshirt,Fashion,1200,5
-7,Keyboard,Electronics,1500,2
-8,Mouse,Electronics,800,3
-9,Jeans,Fashion,2500,2
-10,Smart TV,Electronics,40000,1
-11,Speaker,Electronics,3500,2
-12,Handbag,Fashion,4500,1
-13,Tablet,Electronics,18000,2
-14,Sunglasses,Fashion,2200,3
-15,Power Bank,Electronics,1500,4
+OrderID,Date,City,Product,Category,Price,Quantity
+1,2025-01-01,Ahmedabad,Laptop,Electronics,50000,1
+2,2025-01-02,Surat,Mobile,Electronics,20000,2
+3,2025-01-03,Vadodara,Shoes,Fashion,3000,3
+4,2025-01-04,Rajkot,Watch,Fashion,5000,1
+5,2025-01-05,Ahmedabad,Headphones,Electronics,2000,4
+6,2025-01-06,Surat,Tshirt,Fashion,1200,5
+7,2025-01-07,Vadodara,Keyboard,Electronics,1500,2
+8,2025-01-08,Rajkot,Mouse,Electronics,800,3
+9,2025-01-09,Ahmedabad,Jeans,Fashion,2500,2
+10,2025-01-10,Surat,Smart TV,Electronics,40000,1
+11,2025-01-11,Vadodara,Speaker,Electronics,3500,2
+12,2025-01-12,Rajkot,Handbag,Fashion,4500,1
+13,2025-01-13,Ahmedabad,Tablet,Electronics,18000,2
+14,2025-01-14,Surat,Sunglasses,Fashion,2200,3
+15,2025-01-15,Vadodara,Power Bank,Electronics,1500,4
+
 
 
 
