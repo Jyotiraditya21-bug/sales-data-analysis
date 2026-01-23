@@ -1,0 +1,201 @@
+OrderID,OrderDate,City,Region,Category,Product,Price,Quantity,CustomerType,PaymentMode
+1,2024-09-30,Chennai,South,Electronics,Laptop,62877,5,Returning,Credit Card
+2,2024-10-25,Ahmedabad,West,Electronics,Smart TV,40243,5,Returning,Debit Card
+3,2024-01-29,Bangalore,South,Electronics,Headphones,3435,4,New,NetBanking
+4,2024-07-09,Delhi,North,Fashion,T-shirt,1822,1,Returning,UPI
+5,2024-07-31,Ahmedabad,West,Fashion,Shoes,3828,2,Returning,Cash
+6,2024-01-21,Delhi,North,Electronics,Smart TV,34576,4,Returning,NetBanking
+7,2024-08-01,Ahmedabad,West,Fashion,Watch,7516,3,New,Cash
+8,2024-10-26,Ahmedabad,West,Electronics,Mobile,58886,1,Returning,Cash
+9,2024-11-12,Jaipur,North,Fashion,Watch,7752,1,Returning,Debit Card
+10,2024-05-10,Surat,West,Fashion,T-shirt,1707,4,New,Cash
+11,2024-03-11,Pune,West,Fashion,Jeans,3782,2,Returning,Credit Card
+12,2024-05-07,Jaipur,North,Electronics,Smart TV,37166,1,New,Debit Card
+13,2024-04-05,Pune,West,Fashion,Shoes,3742,1,New,NetBanking
+14,2024-01-15,Bangalore,South,Electronics,Smart TV,65362,4,Returning,Cash
+15,2024-10-08,Mumbai,West,Electronics,Laptop,57588,4,Returning,Cash
+16,2024-12-10,Jaipur,North,Fashion,Shoes,4418,5,Returning,Cash
+17,2024-05-05,Pune,West,Fashion,Jeans,1922,3,New,Credit Card
+18,2024-07-12,Pune,West,Fashion,Watch,5960,1,Returning,Debit Card
+19,2024-05-03,Surat,West,Fashion,T-shirt,1892,2,Returning,NetBanking
+20,2024-05-18,Chennai,South,Fashion,Jeans,3436,4,Returning,Debit Card
+21,2024-08-18,Surat,West,Fashion,Watch,7390,1,Returning,Credit Card
+22,2024-09-30,Delhi,North,Fashion,Watch,5172,3,Returning,NetBanking
+23,2024-07-18,Surat,West,Fashion,T-shirt,1680,2,New,UPI
+24,2024-10-07,Surat,West,Electronics,Smart TV,56432,1,Returning,UPI
+25,2024-08-05,Bangalore,South,Fashion,Jeans,3972,2,New,NetBanking
+26,2024-06-29,Delhi,North,Fashion,Watch,11523,5,New,NetBanking
+27,2024-01-06,Ahmedabad,West,Electronics,Mobile,49272,4,Returning,NetBanking
+28,2024-11-27,Surat,West,Electronics,Laptop,57809,1,New,UPI
+29,2024-11-21,Jaipur,North,Fashion,T-shirt,934,5,Returning,Credit Card
+30,2024-01-02,Pune,West,Fashion,T-shirt,1951,1,Returning,NetBanking
+31,2024-07-14,Mumbai,West,Electronics,Laptop,71159,5,New,UPI
+32,2024-06-06,Surat,West,Fashion,Watch,9948,1,Returning,Debit Card
+33,2024-03-11,Jaipur,North,Fashion,Jeans,2713,4,Returning,UPI
+34,2024-08-08,Delhi,North,Fashion,Jeans,3267,5,Returning,NetBanking
+35,2024-12-05,Chennai,South,Fashion,Shoes,3218,5,Returning,Cash
+36,2024-01-18,Pune,West,Fashion,Shoes,4368,5,Returning,Debit Card
+37,2024-02-28,Surat,West,Fashion,Jeans,2575,3,Returning,UPI
+38,2024-02-16,Bangalore,South,Electronics,Laptop,50059,2,Returning,NetBanking
+39,2024-03-22,Mumbai,West,Electronics,Laptop,66992,1,New,Debit Card
+40,2024-10-04,Pune,West,Electronics,Laptop,53661,5,Returning,Credit Card
+41,2024-04-20,Pune,West,Fashion,T-shirt,1613,1,New,Cash
+42,2024-07-31,Delhi,North,Electronics,Headphones,1527,2,New,Debit Card
+43,2024-04-16,Ahmedabad,West,Fashion,Watch,4771,2,Returning,Cash
+44,2024-10-23,Pune,West,Fashion,T-shirt,1609,2,Returning,Debit Card
+45,2024-12-26,Surat,West,Fashion,Jeans,3338,2,New,Credit Card
+46,2024-01-15,Chennai,South,Electronics,Headphones,4802,3,New,NetBanking
+47,2024-07-01,Jaipur,North,Electronics,Headphones,5254,3,Returning,Cash
+48,2024-11-23,Pune,West,Electronics,Smart TV,64344,1,Returning,NetBanking
+49,2024-11-14,Bangalore,South,Fashion,Shoes,4923,2,Returning,UPI
+50,2024-07-10,Chennai,South,Electronics,Mobile,54603,5,Returning,UPI
+51,2024-10-19,Delhi,North,Fashion,Watch,3484,4,New,Cash
+52,2024-07-17,Bangalore,South,Electronics,Headphones,6493,2,New,UPI
+53,2024-06-16,Surat,West,Fashion,Watch,4318,1,Returning,UPI
+54,2024-09-17,Jaipur,North,Fashion,Watch,11855,2,New,NetBanking
+55,2024-09-06,Ahmedabad,West,Fashion,Shoes,2740,2,Returning,Credit Card
+56,2024-05-23,Mumbai,West,Fashion,Jeans,3596,3,Returning,Credit Card
+57,2024-02-09,Surat,West,Electronics,Smart TV,68888,2,New,NetBanking
+58,2024-07-17,Chennai,South,Fashion,Watch,8113,2,New,Cash
+59,2024-01-20,Pune,West,Electronics,Headphones,2625,1,Returning,Credit Card
+60,2024-05-19,Pune,West,Fashion,Watch,3318,5,New,Credit Card
+61,2024-09-08,Surat,West,Fashion,Jeans,3901,1,New,Debit Card
+62,2024-04-16,Ahmedabad,West,Fashion,Jeans,3256,1,New,Credit Card
+63,2024-04-25,Pune,West,Electronics,Mobile,30067,1,Returning,NetBanking
+64,2024-02-24,Pune,West,Fashion,Shoes,3356,3,New,UPI
+65,2024-02-29,Mumbai,West,Fashion,Jeans,3672,1,New,UPI
+66,2024-07-31,Delhi,North,Electronics,Smart TV,56525,2,Returning,Cash
+67,2024-09-12,Pune,West,Electronics,Mobile,26474,4,New,Credit Card
+68,2024-10-01,Chennai,South,Fashion,T-shirt,1062,1,New,NetBanking
+69,2024-05-01,Delhi,North,Electronics,Headphones,5962,4,New,Credit Card
+70,2024-10-13,Chennai,South,Electronics,Headphones,7386,4,Returning,NetBanking
+71,2024-04-21,Bangalore,South,Electronics,Laptop,64481,2,New,UPI
+72,2024-10-12,Surat,West,Fashion,Shoes,5185,2,New,Cash
+73,2024-07-12,Bangalore,South,Electronics,Smart TV,54601,2,New,Debit Card
+74,2024-12-04,Delhi,North,Electronics,Mobile,32970,3,New,Credit Card
+75,2024-10-02,Mumbai,West,Electronics,Headphones,1851,2,Returning,UPI
+76,2024-02-12,Bangalore,South,Fashion,Shoes,3932,4,Returning,UPI
+77,2024-07-19,Ahmedabad,West,Electronics,Headphones,5247,1,New,NetBanking
+78,2024-09-19,Delhi,North,Electronics,Laptop,71705,5,New,Debit Card
+79,2024-04-14,Bangalore,South,Fashion,Shoes,2919,4,Returning,Cash
+80,2024-09-08,Pune,West,Electronics,Smart TV,53936,2,Returning,Debit Card
+81,2024-05-19,Delhi,North,Fashion,Watch,5589,1,New,Credit Card
+82,2024-11-20,Chennai,South,Electronics,Smart TV,31809,2,Returning,Cash
+83,2024-09-03,Pune,West,Fashion,Shoes,3183,5,Returning,Debit Card
+84,2024-02-20,Jaipur,North,Fashion,Watch,11642,2,Returning,Debit Card
+85,2024-03-20,Bangalore,South,Electronics,Smart TV,52236,5,Returning,Cash
+86,2024-09-23,Bangalore,South,Fashion,Shoes,5538,2,Returning,Debit Card
+87,2024-06-19,Bangalore,South,Electronics,Headphones,6906,3,New,Cash
+88,2024-01-14,Surat,West,Fashion,Jeans,2060,5,New,Credit Card
+89,2024-10-21,Delhi,North,Fashion,T-shirt,1885,4,New,Cash
+90,2024-11-10,Surat,West,Fashion,T-shirt,943,5,Returning,Cash
+91,2024-11-09,Surat,West,Fashion,Jeans,2981,5,New,Debit Card
+92,2024-02-16,Ahmedabad,West,Fashion,Shoes,5399,5,Returning,UPI
+93,2024-04-19,Mumbai,West,Fashion,Jeans,3558,2,Returning,Debit Card
+94,2024-07-23,Mumbai,West,Electronics,Smart TV,32438,2,New,Debit Card
+95,2024-08-24,Ahmedabad,West,Fashion,Jeans,3337,1,New,NetBanking
+96,2024-09-19,Jaipur,North,Electronics,Laptop,54317,1,Returning,Credit Card
+97,2024-08-05,Surat,West,Electronics,Laptop,63761,1,New,Debit Card
+98,2024-10-31,Chennai,South,Fashion,Watch,8193,5,New,Cash
+99,2024-12-14,Bangalore,South,Electronics,Smart TV,69925,4,New,Credit Card
+100,2024-02-26,Pune,West,Fashion,Shoes,3056,3,New,UPI
+101,2024-11-06,Mumbai,West,Fashion,Jeans,2502,4,New,NetBanking
+102,2024-01-30,Ahmedabad,West,Fashion,Watch,4555,3,New,NetBanking
+103,2024-11-19,Bangalore,South,Fashion,Shoes,4194,1,New,NetBanking
+104,2024-03-23,Bangalore,South,Electronics,Laptop,79596,3,Returning,Debit Card
+105,2024-04-01,Chennai,South,Electronics,Laptop,68614,4,Returning,Debit Card
+106,2024-01-13,Jaipur,North,Electronics,Laptop,54654,5,New,Cash
+107,2024-01-27,Ahmedabad,West,Fashion,Watch,9702,2,New,Cash
+108,2024-02-26,Mumbai,West,Electronics,Headphones,1753,4,New,Debit Card
+109,2024-09-25,Ahmedabad,West,Electronics,Laptop,50628,2,New,Credit Card
+110,2024-12-22,Delhi,North,Fashion,T-shirt,1251,1,Returning,Debit Card
+111,2024-04-04,Jaipur,North,Fashion,Jeans,2822,4,Returning,Debit Card
+112,2024-11-04,Pune,West,Electronics,Smart TV,37963,5,New,Credit Card
+113,2024-10-18,Surat,West,Electronics,Laptop,57100,4,New,NetBanking
+114,2024-02-06,Chennai,South,Fashion,Jeans,2344,2,Returning,Credit Card
+115,2024-05-26,Pune,West,Fashion,Watch,9638,5,New,Cash
+116,2024-02-04,Jaipur,North,Electronics,Smart TV,63962,4,Returning,Cash
+117,2024-04-07,Ahmedabad,West,Fashion,Jeans,2517,3,Returning,Debit Card
+118,2024-03-09,Jaipur,North,Fashion,T-shirt,1643,5,Returning,UPI
+119,2024-03-29,Jaipur,North,Fashion,Watch,8993,5,Returning,UPI
+120,2024-03-18,Bangalore,South,Fashion,T-shirt,1805,3,New,NetBanking
+121,2024-06-24,Delhi,North,Electronics,Laptop,45384,3,New,Credit Card
+122,2024-04-26,Mumbai,West,Electronics,Smart TV,53716,1,Returning,Debit Card
+123,2024-04-03,Mumbai,West,Fashion,Watch,10485,4,New,Debit Card
+124,2024-02-21,Bangalore,South,Electronics,Headphones,2662,3,Returning,NetBanking
+125,2024-07-15,Mumbai,West,Electronics,Mobile,55724,3,Returning,Cash
+126,2024-09-15,Jaipur,North,Electronics,Mobile,52452,5,New,Debit Card
+127,2024-04-21,Jaipur,North,Electronics,Smart TV,48841,4,Returning,Credit Card
+128,2024-10-10,Delhi,North,Electronics,Headphones,6933,4,Returning,Credit Card
+129,2024-10-07,Pune,West,Fashion,T-shirt,1423,3,Returning,UPI
+130,2024-12-12,Ahmedabad,West,Electronics,Laptop,45444,1,Returning,UPI
+131,2024-03-16,Delhi,North,Electronics,Headphones,4535,5,New,UPI
+132,2024-03-07,Surat,West,Fashion,Watch,6077,1,Returning,UPI
+133,2024-11-27,Delhi,North,Fashion,Jeans,3623,4,New,Debit Card
+134,2024-01-26,Ahmedabad,West,Electronics,Headphones,3024,4,Returning,Cash
+135,2024-04-10,Bangalore,South,Fashion,Watch,4743,3,New,NetBanking
+136,2024-07-14,Ahmedabad,West,Fashion,Shoes,5606,3,New,Credit Card
+137,2024-02-16,Pune,West,Fashion,Watch,9389,5,Returning,UPI
+138,2024-03-09,Mumbai,West,Electronics,Smart TV,58369,5,New,UPI
+139,2024-09-16,Ahmedabad,West,Fashion,Jeans,3910,4,New,Cash
+140,2024-07-19,Pune,West,Fashion,Jeans,2929,4,Returning,Cash
+141,2024-10-02,Pune,West,Electronics,Headphones,7853,5,Returning,UPI
+142,2024-01-18,Pune,West,Electronics,Mobile,51056,2,New,UPI
+143,2024-11-30,Chennai,South,Fashion,Jeans,2465,2,New,UPI
+144,2024-08-09,Surat,West,Electronics,Smart TV,56916,1,New,Credit Card
+145,2024-08-10,Mumbai,West,Electronics,Laptop,59775,5,Returning,UPI
+146,2024-04-07,Bangalore,South,Electronics,Smart TV,35550,4,Returning,NetBanking
+147,2024-09-12,Bangalore,South,Fashion,Jeans,2708,3,Returning,UPI
+148,2024-06-28,Pune,West,Fashion,Jeans,2051,4,New,UPI
+149,2024-07-13,Delhi,North,Fashion,T-shirt,1602,4,New,Credit Card
+150,2024-03-29,Surat,West,Electronics,Smart TV,47352,2,Returning,UPI
+151,2024-10-25,Ahmedabad,West,Fashion,Jeans,1997,5,Returning,Debit Card
+152,2024-06-30,Bangalore,South,Fashion,T-shirt,894,1,New,Credit Card
+153,2024-03-29,Chennai,South,Fashion,T-shirt,1407,2,Returning,UPI
+154,2024-08-23,Pune,West,Electronics,Mobile,41061,4,Returning,UPI
+155,2024-09-09,Mumbai,West,Fashion,T-shirt,1453,4,Returning,Debit Card
+156,2024-09-16,Chennai,South,Electronics,Headphones,3240,3,New,Cash
+157,2024-02-04,Pune,West,Electronics,Laptop,75228,3,Returning,Credit Card
+158,2024-05-21,Pune,West,Fashion,T-shirt,1068,3,New,NetBanking
+159,2024-05-13,Surat,West,Fashion,Jeans,1911,5,Returning,Debit Card
+160,2024-06-15,Mumbai,West,Fashion,Shoes,3644,2,Returning,NetBanking
+161,2024-12-20,Ahmedabad,West,Fashion,T-shirt,1104,3,New,Debit Card
+162,2024-07-14,Bangalore,South,Electronics,Smart TV,36634,2,Returning,Credit Card
+163,2024-08-01,Ahmedabad,West,Fashion,Jeans,3559,3,Returning,UPI
+164,2024-06-10,Chennai,South,Fashion,Shoes,4713,3,Returning,NetBanking
+165,2024-06-25,Surat,West,Electronics,Headphones,7618,4,New,UPI
+166,2024-04-14,Mumbai,West,Electronics,Laptop,62305,5,New,Cash
+167,2024-07-01,Mumbai,West,Electronics,Headphones,1640,4,New,NetBanking
+168,2024-03-15,Delhi,North,Electronics,Headphones,3409,1,New,UPI
+169,2024-01-31,Mumbai,West,Fashion,Jeans,3079,5,Returning,Cash
+170,2024-03-23,Bangalore,South,Electronics,Mobile,38626,3,New,NetBanking
+171,2024-11-29,Chennai,South,Fashion,T-shirt,946,5,New,Cash
+172,2024-04-12,Ahmedabad,West,Fashion,Shoes,4761,4,New,UPI
+173,2024-03-02,Bangalore,South,Fashion,Shoes,3878,2,Returning,Debit Card
+174,2024-01-03,Delhi,North,Electronics,Headphones,1916,1,New,Credit Card
+175,2024-06-23,Chennai,South,Fashion,Watch,6162,1,Returning,Cash
+176,2024-08-31,Bangalore,South,Electronics,Mobile,22809,2,New,Cash
+177,2024-07-13,Pune,West,Electronics,Headphones,1589,1,Returning,NetBanking
+178,2024-03-27,Jaipur,North,Fashion,Shoes,3166,5,New,NetBanking
+179,2024-01-26,Surat,West,Electronics,Smart TV,36202,5,New,UPI
+180,2024-05-14,Chennai,South,Electronics,Headphones,2441,5,New,NetBanking
+181,2024-05-22,Bangalore,South,Fashion,Watch,6475,2,New,NetBanking
+182,2024-09-24,Jaipur,North,Electronics,Mobile,18303,5,New,NetBanking
+183,2024-11-16,Jaipur,North,Electronics,Headphones,1888,1,Returning,UPI
+184,2024-07-23,Pune,West,Fashion,Watch,4165,4,Returning,Debit Card
+185,2024-01-06,Chennai,South,Fashion,T-shirt,1288,3,Returning,UPI
+186,2024-11-21,Pune,West,Electronics,Laptop,67486,3,New,NetBanking
+187,2024-01-09,Ahmedabad,West,Fashion,Shoes,5259,2,New,UPI
+188,2024-03-30,Ahmedabad,West,Electronics,Laptop,55944,3,New,Cash
+189,2024-09-11,Pune,West,Electronics,Mobile,22366,2,Returning,Credit Card
+190,2024-10-15,Surat,West,Electronics,Laptop,58083,5,Returning,UPI
+191,2024-01-31,Surat,West,Fashion,Watch,3326,2,New,UPI
+192,2024-06-17,Delhi,North,Electronics,Laptop,49735,1,New,Cash
+193,2024-09-28,Mumbai,West,Fashion,T-shirt,1904,1,New,UPI
+194,2024-08-22,Surat,West,Electronics,Headphones,7529,5,New,Debit Card
+195,2024-02-09,Bangalore,South,Electronics,Headphones,2285,2,New,NetBanking
+196,2024-01-07,Bangalore,South,Fashion,Watch,7906,5,New,Debit Card
+197,2024-06-22,Chennai,South,Electronics,Laptop,58017,4,Returning,Cash
+198,2024-09-19,Bangalore,South,Fashion,Shoes,5110,4,New,Debit Card
+199,2024-12-05,Bangalore,South,Electronics,Laptop,47587,4,Returning,Debit Card
+200,2024-01-13,Surat,West,Fashion,Shoes,4297,4,Returning,Debit Card
